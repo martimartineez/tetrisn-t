@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="sidebar-left">
+            <div id="hold-box">
+                <h3>HOLD</h3>
+                <canvas id="hold-canvas" width="100" height="100"></canvas>
+            </div>
+        </div>
+        <div id="board-wrapper">
+            <canvas id="game-canvas"></canvas>
+            <div id="overlay" class="hidden">
+                <div id="overlay-content">
+                    <h1 id="overlay-title">TETRIS</h1>
+                    <p id="overlay-message">Presiona ENTER para jugar</p>
+                </div>
+            </div>
+        </div>
+        <div id="sidebar-right">
+            <div id="next-box">
+                <h3>SIGUIENTE</h3>
+                <canvas id="next-canvas" width="100" height="100"></canvas>
+            </div>
+            <div id="score-box">
+                <h3>PUNTAJE</h3>
+                <p id="score">0</p>
+            </div>
+            <div id="level-box">
+                <h3>NIVEL</h3>
+                <p id="level">1</p>
+            </div>
+            <div id="lines-box">
+                <h3>LÍNEAS</h3>
+                <p id="lines">0</p>
+            </div>
+        </div>
+    </div>
+    <div id="controls-info">
+        <p>← → Mover | ↑ Rotar | ↓ Bajar | SPACE Caída | C Hold | P Pausa</p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
